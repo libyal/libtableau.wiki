@@ -1,4 +1,14 @@
-Library to read metadata from the Tableau(TM) forensic bridges (write blockers) based on tableau-parm.
+libtableau is a library to support the Tableau(TM) forensic bridge (write blocker).
+
+Project information:
+
+
+* Status: alpha
+* Licence: LGPLv3+
 
 For more information see:
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiScXhxZnpVTFpkX0E/)
+
+* [How to build from source](https://github.com/libyal/libtableau/wiki/Building)
+* [Downloads](https://github.com/libyal/libtableau/releases)
+* [Documentation](https://github.com/libyal/libtableau/tree/master/documentation)
+
