@@ -9,5 +9,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libtableau/wiki/Building)
 * [Downloads](https://github.com/libyal/libtableau/releases)
-* [Documentation](https://github.com/libyal/libtableau/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libtableau/tree/main/documentation)
 
